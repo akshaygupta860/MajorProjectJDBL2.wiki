@@ -1,4 +1,4 @@
-"WalletService" is a Spring Boot JPA application that stores user wallet information. We have used MySql Databse. We have used Kafka for messaging queue.
+"WalletService" is a Spring Boot JPA application that stores user wallet information. We have used MySql and Redis databse. We have used Kafka for messaging queue.
 TransactionResource class contain Api's of transaction like sendMoney, getBalance etc.
 WalletResource class contain Api's related to Wallet like createNewWallet, updateWallet etc.
 
